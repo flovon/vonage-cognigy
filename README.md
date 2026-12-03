@@ -491,7 +491,7 @@ The node stores the raw Vonage API response under the configured key (default: `
 
 Sends a message using a raw, hand-crafted Vonage Messages API JSON payload. Use this node when you need full control over the request body — for channels or message types not covered by the guided node (e.g. MMS, WhatsApp), or when you want to pass a dynamically assembled payload from a Code node.
 
-[Messages API (Raw JSON) node — JSON editor with MMS example payload](./docs/9.%20Messages%20API%20JSON.png)
+![Messages API (Raw JSON) node — JSON editor with MMS example payload](./docs/9.%20Messages%20API%20JSON.png)
 
 #### Fields
 

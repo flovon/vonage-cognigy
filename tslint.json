@@ -1,0 +1,19 @@
+{
+    "defaultSeverity": "error",
+    "extends": ["tslint:recommended"],
+    "rules": {
+        "no-console":          true,
+        "no-unused-variable":  true,
+        "semicolon":           [true, "always"],
+        "trailing-comma":      [true, {"multiline": "always", "singleline": "never"}],
+        "quotemark":           [true, "double"],
+        "no-var-keyword":      true,
+        "prefer-const":        true,
+        "eofline":             true,
+        "indent":              [true, "spaces", 4],
+        "max-line-length":     [true, 160]
+    },
+    "linterOptions": {
+        "exclude": ["node_modules/**/*", "build/**/*"]
+    }
+}

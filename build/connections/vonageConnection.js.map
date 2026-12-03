@@ -1,0 +1,1 @@
+{"version":3,"file":"vonageConnection.js","sourceRoot":"","sources":["../../src/connections/vonageConnection.ts"],"names":[],"mappings":";;;AAEa,QAAA,mBAAmB,GAAsB;IACrD,IAAI,EAAE,WAAW;IACjB,KAAK,EAAE,0BAA0B;IACjC,MAAM,EAAE;QACP,EAAE,SAAS,EAAE,eAAe,EAAE;QAC9B,EAAE,SAAS,EAAE,YAAY,EAAE;KAC3B;CACD,CAAC"}

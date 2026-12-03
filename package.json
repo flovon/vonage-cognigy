@@ -1,0 +1,35 @@
+{
+	"name": "vonage",
+	"version": "5.0.0",
+	"description": "Integrates Cognigy.AI with Vonage \u2014 SMS, RCS (text, image, video, file, card, carousel), Verify V2, and legacy Verify v1",
+	"main": "build/module.js",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/Cognigy/Extensions"
+	},
+	"scripts": {
+		"transpile": "tsc -p .",
+		"zip": "tar --exclude='._*' -czf vonage.tar.gz build/ package.json package-lock.json README.md icon.png",
+		"build": "npm run transpile && npm run zip"
+	},
+	"keywords": [
+		"SMS",
+		"RCS",
+		"Verify",
+		"Messaging",
+		"Vonage"
+	],
+	"author": "Cognigy GmbH",
+	"license": "MIT",
+	"devDependencies": {
+		"@types/jsonwebtoken": "^9.0.6",
+		"@types/node": "^20.0.0",
+		"typescript": "^5.7.0"
+	},
+	"dependencies": {
+		"@cognigy/extension-tools": "^0.19.0",
+		"axios": "^1.9.0",
+		"jsonwebtoken": "^9.0.2",
+		"uuid": "^11.1.1"
+	}
+}

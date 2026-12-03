@@ -223,7 +223,7 @@ The extension uses two connection types.
 
 Sends an SMS or RCS message using the Vonage Messages API v1. A single node covers some supported channel/message-type combinations. Each channel type shows only the fields relevant to that type.(a full Messages API Support is provided via the JSON node)
 
-[Send Message node — Channel selector dropdown showing SMS and all RCS options](./docs/7.%20Messages%20API%20Node.png)
+![Send Message node — Channel selector dropdown showing SMS and all RCS options](./docs/7.%20Messages%20API%20Node.png)
 
 #### Common fields (always visible)
 

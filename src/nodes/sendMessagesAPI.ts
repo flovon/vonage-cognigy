@@ -736,7 +736,7 @@ export const sendMessagesAPINode = createNodeDescriptor({
 				url: endpoint,
 				headers: {
 					Authorization: `Bearer ${token}`,
-				"Vonage-Product-Path": "extension-cognigy",
+					"Vonage-Product-Path": "extension-cognigy",
 					"Content-Type": "application/json",
 					Accept: "application/json"
 				},

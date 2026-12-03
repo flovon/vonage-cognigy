@@ -747,8 +747,8 @@ Initiates a Vonage Verify V2 workflow to send an OTP to the user. Supports SMS, 
 | **Connection**  | Connection | ✅        | Vonage Application (JWT) connection                                  |
 | **Brand**       | Text       | ✅        | Name displayed in the OTP message, e.g. `MyApp`                      |
 | **To**          | Text       | ✅        | Recipient phone number in E.164 format                               |
-| **Channel**     | Select     | ✅        | Delivery channel: `sms`, `whatsapp`, `voice`, `email`, `silent_auth` |
-| **Code Length** | Number     | ➖        | OTP length (4–10 digits). Default: 4.                                |
+| **Channel**     | Select     | ✅        | Delivery channel: `sms`, , `RCS`, `whatsapp`, `voice`, `email`.      |
+| **Code Length** | Number     | ➖        | OTP length (4–10 digits). Default: 6.                                |
 | **Locale**      | Text       | ➖        | BCP-47 language tag for the message, e.g. `de-DE`. Default: `en-US`. |
 
 

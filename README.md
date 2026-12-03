@@ -557,7 +557,7 @@ Sends a message using a raw, hand-crafted Vonage Messages API JSON payload. Use 
 }
 ```
 
-📖 Full list of supported channels and message types: [Vonage Messages API Reference](https://developer.vonage.com/en/api/messages-olympus)
+📖 Full list of supported channels and message types: [Vonage Messages API Reference](https://developer.vonage.com/en/api/messages)
 
 ---
 
@@ -589,7 +589,7 @@ Retrieves real-time intelligence about a phone number. Up to 14 insights can be 
 | 5   | **Subscriber Match**      | 11 identity fields (see below)                                                                   | Beta              |
 | 6   | **Number Recycling**      | `Check From Date (YYYY-MM-DD)`                                                                   | Developer Preview |
 | 7   | **Location Verification** | `Radius (m)`, `Center Latitude`, `Center Longitude`                                              | Developer Preview |
-| 8   | **Roaming**               | None                                                                                             | Developer Preview |
+| 8   | **Roaming**               | None - returns if device is in roaming, and what Country and opperator                           | Developer Preview |
 | 9   | **Reachability**          | None — returns DATA / SMS connectivity                                                           | Developer Preview |
 | 10  | **Device Swap**           | `Period (hours)` — same as SIM Swap                                                              | Developer Preview |
 | 11  | **Age Verification**      | `Age Threshold`, `Given Name`, `Family Name`, `Include Content Lock`, `Include Parental Control` | Developer Preview |
@@ -632,11 +632,8 @@ When Subscriber Match is enabled, fill in at least one of the following identity
 
 ```json
 {
-  "success": true,
-  "requestId": "aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
-  "data": {
-    "request_id": "aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
-    "insights": {
+   "request_id": "aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
+   "insights": {
       "format": {
         "country_code": "US",
         "country_name": "United States",
@@ -652,8 +649,7 @@ When Subscriber Match is enabled, fill in at least one of the following identity
         "latest_sim_swap_at": "2024-07-08T09:30:27.504Z",
         "status": { "code": "OK", "message": "Success" }
       }
-    }
-  }
+   }
 }
 ```
 

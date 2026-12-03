@@ -1,1 +1,0 @@
-{"version":3,"file":"vonageLegacyConnection.js","sourceRoot":"","sources":["../../src/connections/vonageLegacyConnection.ts"],"names":[],"mappings":";;;AAEa,QAAA,sBAAsB,GAAsB;IACxD,IAAI,EAAE,QAAQ;IACd,KAAK,EAAE,kCAAkC;IACzC,MAAM,EAAE;QACP,EAAE,SAAS,EAAE,QAAQ,EAAE;QACvB,EAAE,SAAS,EAAE,WAAW,EAAE;KAC1B;CACD,CAAC"}
